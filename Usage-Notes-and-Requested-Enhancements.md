@@ -8,3 +8,13 @@
 - Function for delay in ms between characters
 
 
+feel free to npm down the latest and try it
+just pushed and published
+simple usage:
+g FILENAME -g LOGFILE
+typing ! or ~ is immediate
+CTRL-C sends ! if not in feedhold, and exits if in feedhold
+CTRL-D is passed to the board and otherwise not handled specially
+install command again:
+sudo npm install -g tinyg --build-from-source
+from anywhere
