@@ -18,9 +18,10 @@
 ##Requested Enhancements
 - [ ] Add a function to run a file from the command line without restarting
 - [ ] Return control to the command line when a file is finished
-- [ ] Output direction and time in a more human readable format, like:
-  - [>>>yymmdd.hh.mm.ss.msec]
-  - [<<<yymmdd.hh.mm.ss.msec]
+- [ ] Output port, direction and time in a more human readable format, like:
+  - [C>> yymmdd.hh.mm.ss.msec]
+  - [D>> yymmdd.hh.mm.ss.msec]
+  - [<<< yymmdd.hh.mm.ss.msec]
 - [ ] Support text mode commands down and display responses (as normal)
 - [x] Remove the checksum NaN from the response message. Checksums have been deprecated
 - [ ] Function for delay in ms between lines
