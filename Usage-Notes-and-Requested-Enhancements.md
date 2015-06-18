@@ -1,13 +1,6 @@
 ##Usage Notes
 - Enter a ! to feedhold a file. From there you can cancel the job with a ^c^c
 
-##Requested Enhancements
-- [ ] Add a function to run a file from the command line without restarting
-- [ ] Remove the checksum NaN from the response message. Checksums have been deprecated
-- [ ] Function for delay in ms between lines
-- [ ] Function for delay in ms between characters
-
-
 - feel free to npm down the latest and try it
   - just pushed and published
   - simple usage:
@@ -18,3 +11,18 @@
   - install command again:
   - sudo npm install -g tinyg --build-from-source
   - from anywhere
+
+###Usage Questions
+- [ ] How do you interpret the time? What are the units? Ms?
+
+##Requested Enhancements
+- [ ] Add a function to run a file from the command line without restarting
+- [ ] Return control to the command line when a file is finished
+- [ ] Output direction and time in a more human readable format, like:
+  - [>>>yymmdd.hh.mm.ss.msec]
+  - [<<<yymmdd.hh.mm.ss.msec]
+- [ ] Support text mode commands down and display responses (as normal)
+- [x] Remove the checksum NaN from the response message. Checksums have been deprecated
+- [ ] Function for delay in ms between lines
+- [ ] Function for delay in ms between characters
+
