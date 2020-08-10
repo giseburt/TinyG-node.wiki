@@ -1,4 +1,4 @@
-##Usage Notes
+## Usage Notes
 - Enter a ! to feedhold a file. From there you can cancel the job with a ^c^c
 
 - feel free to npm down the latest and try it
@@ -12,10 +12,10 @@
   - sudo npm install -g tinyg --build-from-source
   - from anywhere
 
-###Usage Questions
+### Usage Questions
 - [ ] How do you interpret the time? What are the units? Ms?
 
-##Requested Enhancements
+## Requested Enhancements
 - [ ] Add a function to run a file from the command line without restarting
 - [ ] Return control to the command line when a file is finished
 - [ ] Output port, direction and time in a more human readable format, like:
